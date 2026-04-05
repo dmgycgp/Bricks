@@ -25,13 +25,13 @@ export class Paddle implements Rect {
     ctx.save();
     
     // Paddle Glow
-    ctx.shadowColor = 'rgba(0, 255, 255, 0.8)';
-    ctx.shadowBlur = 15;
+    ctx.shadowColor = 'rgba(103, 232, 249, 0.72)';
+    ctx.shadowBlur = 14;
     
     // Gradient
     const grad = ctx.createLinearGradient(this.x, this.y, this.x, this.y + this.height);
-    grad.addColorStop(0, '#00FFFF'); // Cyan
-    grad.addColorStop(1, '#008080'); // Dark Cyan
+    grad.addColorStop(0, '#67E8F9');
+    grad.addColorStop(1, '#0284C7');
     
     ctx.fillStyle = grad;
     
@@ -50,7 +50,7 @@ export class Paddle implements Rect {
     
     // Inner highlight
     ctx.shadowBlur = 0;
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.5)';
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.62)';
     ctx.lineWidth = 1.5;
     ctx.stroke();
 

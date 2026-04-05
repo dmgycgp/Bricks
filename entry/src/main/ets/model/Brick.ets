@@ -22,13 +22,13 @@ export class Brick implements Rect {
   draw(ctx: CanvasRenderingContext2D) {
     if (this.isDestroyed) return;
     if (this.isIndestructible) {
-      ctx.fillStyle = '#6B7280';
-      ctx.strokeStyle = '#9CA3AF';
+      ctx.fillStyle = '#475569';
+      ctx.strokeStyle = '#94A3B8';
     } else {
-      ctx.fillStyle = '#7C3AED';
-      ctx.strokeStyle = '#A78BFA';
+      ctx.fillStyle = '#38BDF8';
+      ctx.strokeStyle = '#D8F5FF';
     }
-    ctx.lineWidth = 1;
+    ctx.lineWidth = 1.2;
     ctx.fillRect(this.x, this.y, this.width, this.height);
     ctx.strokeRect(this.x, this.y, this.width, this.height);
   }

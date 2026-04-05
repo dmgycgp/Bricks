@@ -38,13 +38,13 @@ export class Ball {
     ctx.save();
     
     // Ball Glow
-    ctx.shadowColor = '#FFFFFF';
-    ctx.shadowBlur = 10;
+    ctx.shadowColor = 'rgba(255, 209, 102, 0.88)';
+    ctx.shadowBlur = 12;
 
     // Ball Gradient
     const grad = ctx.createRadialGradient(this.x - this.radius/3, this.y - this.radius/3, this.radius/4, this.x, this.y, this.radius);
-    grad.addColorStop(0, '#FFFFFF'); // Bright center
-    grad.addColorStop(1, '#A855F7'); // Purple edge
+    grad.addColorStop(0, '#FFF7ED');
+    grad.addColorStop(1, '#FFD166');
     
     ctx.beginPath();
     ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
